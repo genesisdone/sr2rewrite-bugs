@@ -1,0 +1,212 @@
+[
+ {
+  "number": 1,
+  "title": "Example: tow truck falls through the bridge",
+  "body": "Example: tow truck falls through the bridge",
+  "body_html": "<h3>What happens</h3><p>Example: tow truck falls through the bridge. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre>",
+  "state": "open",
+  "state_reason": null,
+  "user": {
+   "login": "example-a"
+  },
+  "assignees": [],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Vehicles"
+   },
+   {
+    "name": "severity: major"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-12-07T10:00:00Z",
+  "updated_at": "2026-12-12T10:00:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 2,
+  "title": "Example: game freezes when the crib door opens",
+  "body": "Example: game freezes when the crib door opens",
+  "body_html": "<h3>What happens</h3><p>Example: game freezes when the crib door opens. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre>",
+  "state": "open",
+  "state_reason": null,
+  "user": {
+   "login": "example-b"
+  },
+  "assignees": [],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Cribs and stores"
+   },
+   {
+    "name": "severity: crash"
+   },
+   {
+    "name": "confirmed"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-12-14T10:00:00Z",
+  "updated_at": "2026-12-19T10:00:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 3,
+  "title": "Example: radio plays two songs at once",
+  "body": "Example: radio plays two songs at once",
+  "body_html": "<h3>What happens</h3><p>Example: radio plays two songs at once. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre>",
+  "state": "open",
+  "state_reason": null,
+  "user": {
+   "login": "example-a"
+  },
+  "assignees": [
+   {
+    "login": "example-c"
+   }
+  ],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Sound and music"
+   },
+   {
+    "name": "severity: minor"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-12-13T10:00:00Z",
+  "updated_at": "2026-12-18T10:00:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 4,
+  "title": "Example: police ignore a stolen car",
+  "body": "Example: police ignore a stolen car",
+  "body_html": "<h3>What happens</h3><p>Example: police ignore a stolen car. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre>",
+  "state": "open",
+  "state_reason": null,
+  "user": {
+   "login": "example-b"
+  },
+  "assignees": [
+   {
+    "login": "example-d"
+   }
+  ],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Police and gangs"
+   },
+   {
+    "name": "severity: major"
+   },
+   {
+    "name": "needs testing"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-12-15T10:00:00Z",
+  "updated_at": "2026-12-20T10:00:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 5,
+  "title": "Example: hat floats above the head",
+  "body": "Example: hat floats above the head",
+  "body_html": "<h3>What happens</h3><p>Example: hat floats above the head. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre>",
+  "state": "closed",
+  "state_reason": "completed",
+  "user": {
+   "login": "example-a"
+  },
+  "assignees": [
+   {
+    "login": "example-c"
+   }
+  ],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Character and clothes"
+   },
+   {
+    "name": "severity: minor"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-12-16T10:00:00Z",
+  "updated_at": "2026-12-21T10:00:00Z",
+  "closed_at": "2026-12-21T10:00:00Z"
+ },
+ {
+  "number": 6,
+  "title": "Example: tow truck sinks into the bridge",
+  "body": "Example: tow truck sinks into the bridge",
+  "body_html": "<h3>What happens</h3><p>Example: tow truck sinks into the bridge. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre>",
+  "state": "closed",
+  "state_reason": "not_planned",
+  "user": {
+   "login": "example-d"
+  },
+  "assignees": [],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Vehicles"
+   },
+   {
+    "name": "severity: major"
+   },
+   {
+    "name": "duplicate"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-12-09T10:00:00Z",
+  "updated_at": "2026-12-14T10:00:00Z",
+  "closed_at": "2026-12-14T10:00:00Z"
+ },
+ {
+  "number": 7,
+  "title": "Example: <img src=x onerror=alert(1)> in a title",
+  "body": "Example: <img src=x onerror=alert(1)> in a title",
+  "body_html": "<h3>What happens</h3><p>Example: <img src=x onerror=alert(1)> in a title. Seen twice in a row.</p><h3>What should happen</h3><p><em>No response</em></p><h3>How to make it happen</h3><ol><li>Start with --free</li><li>Go there</li></ol><h3>Log</h3><pre><code>thread 'main' panicked</code></pre><img src=x onerror=\"window.HACKED=1\"><script>window.HACKED=1</script>",
+  "state": "open",
+  "state_reason": null,
+  "user": {
+   "login": "example-a"
+  },
+  "assignees": [],
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "area: Other"
+   },
+   {
+    "name": "severity: minor"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-12-10T10:00:00Z",
+  "updated_at": "2026-12-15T10:00:00Z",
+  "closed_at": null
+ }
+]

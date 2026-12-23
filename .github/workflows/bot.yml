@@ -1,0 +1,23 @@
+name: Bug bot
+on:
+  issues:
+    types: [opened, closed]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  bot:
+    # Ordinary comments do not need a run.
+    if: github.event_name != 'issue_comment' || (!github.event.issue.pull_request && contains(github.event.comment.body, '/'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/bot.py
+        env:
+          GH_TOKEN: ${{ github.token }}

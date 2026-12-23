@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src https: data:; media-src https:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>SR2 rewrite bugs</title>
+<meta name="description" content="Report a bug in the Saints Row 2 rewrite, see what is known, claim one and see what is fixed.">
+<meta property="og:title" content="SR2 rewrite bugs">
+<meta property="og:description" content="Report a bug in the Saints Row 2 rewrite, see what is known, claim one and see what is fixed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23e0a81c' d='M1 1h14v14H1z'/%3E%3Cpath fill='%231b1c1c' d='M7 3h2v6H7zM7 11h2v2H7z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <div>
+    <h1>SR2 rewrite bugs</h1>
+    <p class="soft">What is broken in the Saints Row 2 rewrite, who is fixing it, and what is done.</p>
+  </div>
+  <a class="b main" href="#report">Report a bug</a>
+</header>
+
+<nav aria-label="Bug lists"><div class="wrap" id="tabs">
+  <a href="#open">Free to claim <span data-count="open"></span></a>
+  <a href="#claimed">Being fixed <span data-count="claimed"></span></a>
+  <a href="#testing">Needs testing <span data-count="testing"></span></a>
+  <a href="#fixed">Fixed <span data-count="fixed"></span></a>
+  <a href="#all">All reports <span data-count="all"></span></a>
+  <a href="#help">How it works</a>
+</div></nav>
+
+<main class="wrap">
+  <p class="note" id="problem" role="status" hidden></p>
+
+  <section id="list">
+    <p class="soft" id="about"></p>
+    <div class="tools">
+      <input type="search" id="search" placeholder="Search by words, number or person" aria-label="Search bugs">
+      <select id="area" aria-label="Area"></select>
+      <select id="severity" aria-label="How bad"></select>
+      <select id="sort" aria-label="Order">
+        <option value="bad">Worst first</option>
+        <option value="new">Newest first</option>
+        <option value="active">Last changed first</option>
+        <option value="old">Oldest first</option>
+      </select>
+    </div>
+    <ul class="bugs" id="bugs"></ul>
+    <p class="empty soft" id="empty" hidden></p>
+  </section>
+
+  <section id="report" hidden>
+    <h2>Report a bug</h2>
+    <p class="soft">One bug per report. You need a free GitHub account to send it.</p>
+    <form id="form" novalidate></form>
+  </section>
+
+  <section id="help" hidden>
+    <div class="two">
+      <div>
+        <h2>From report to fixed</h2>
+        <ol>
+          <li><b>Report.</b> Fill in the form here. It opens on GitHub, where you add pictures and send it.</li>
+          <li><b>Claim.</b> Somebody takes the bug, so that two people do not fix the same thing.</li>
+          <li><b>Fix.</b> When it is done, that person marks it as fixed and it waits for a test.</li>
+          <li><b>Test.</b> The reporter tries the new version. If the bug is gone it is closed, else it goes back to the person fixing it.</li>
+        </ol>
+        <p>A claim ends after three weeks without news, so that others can take the bug.</p>
+        <h2>A report that helps</h2>
+        <ul>
+          <li>Search first. If it is known, open that bug and press <b>It happens to me too</b>.</li>
+          <li>Try the same thing in the original game if you can. We copy the original, its odd parts included.</li>
+          <li>Write the steps from starting the game, so that somebody else gets there.</li>
+          <li>Never attach game files or the game's exe. Everything here is public.</li>
+        </ul>
+        <h2>How to get a log</h2>
+        <p>Start the game from a command window in its folder with the line below. Then paste the end of <code>sr2_log.txt</code> into the report.</p>
+        <pre><code>run_sr2.bat 2&gt; sr2_log.txt</code></pre>
+      </div>
+      <div>
+        <h2>Commands</h2>
+        <p>The buttons here copy these for you. You can also type them yourself as a comment on GitHub. A bot answers in about a minute.</p>
+        <dl class="commands">
+          <dt>/claim</dt><dd>You work on it.</dd>
+          <dt>/unclaim</dt><dd>You give it back.</dd>
+          <dt>/fixed in 1a2b3c4</dt><dd>You fixed it. Say in which commit.</dd>
+          <dt>/works</dt><dd>You tested it and the bug is gone. For the reporter and maintainers.</dd>
+          <dt>/broken</dt><dd>It is still there, or it came back. For the reporter and maintainers.</dd>
+          <dt>/metoo</dt><dd>It happens to you as well.</dd>
+          <dt>/duplicate #12</dt><dd>Same bug as number 12. For maintainers.</dd>
+          <dt>/close reason</dt><dd>Not a bug, or it will stay. For maintainers.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <noscript>This page needs JavaScript. The same bugs are <a href="https://github.com/genesisdone/sr2rewrite-bugs/issues">on GitHub</a>.</noscript>
+</main>
+
+<footer class="wrap soft">Saints Row 2 is by Volition. This is a fan project without any connection to the owners of the game. <a href="https://github.com/genesisdone/sr2rewrite-bugs">GitHub</a> · <a href="https://genesisdone.github.io/">More projects</a></footer>
+
+<dialog id="dialog" aria-labelledby="bug-title">
+  <div class="dialog-head">
+    <div><h2 id="bug-title"></h2><p class="meta" id="bug-meta"></p></div>
+    <button class="b" id="close" type="button">Close</button>
+  </div>
+  <div class="dialog-body" id="bug-body"></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

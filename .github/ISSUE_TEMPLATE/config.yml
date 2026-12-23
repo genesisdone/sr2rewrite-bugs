@@ -1,0 +1,6 @@
+# Must stay true: the report form on the page opens a filled-in blank issue.
+blank_issues_enabled: true
+contact_links:
+  - name: See all bugs first
+    url: https://genesisdone.github.io/sr2rewrite-bugs/
+    about: Search the list. Your bug may be known already.

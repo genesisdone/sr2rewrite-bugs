@@ -1,0 +1,103 @@
+# The labels and options here must match options.json and app.js (tests/test_bot.py checks it).
+name: Report a bug
+description: Something in the SR2 rewrite does not work as it should
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Add pictures and logs, but never game files, the game's exe or personal data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What should happen
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: Step by step, from starting the game.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game
+      description: Mission, activity, shop or part of the map.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - "Missions"
+        - "Activities and diversions"
+        - "Vehicles"
+        - "People and AI"
+        - "Player and movement"
+        - "Weapons and combat"
+        - "Police and gangs"
+        - "Graphics"
+        - "World and map"
+        - "Sound and music"
+        - "Menus and HUD"
+        - "Character and clothes"
+        - "Cribs and stores"
+        - "Saving and loading"
+        - "Performance"
+        - "Starting the game"
+        - "Other"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it
+      options:
+        - "Crash or freeze"
+        - "Stops me from going on"
+        - "Clearly wrong"
+        - "Small thing"
+    validations:
+      required: true
+  - type: dropdown
+    id: original
+    attributes:
+      label: In the original game
+      options:
+        - "The original does this right"
+        - "The original does the same"
+        - "I don't know"
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options:
+        - "Every time"
+        - "Sometimes"
+        - "Only once"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The commit (git rev-parse --short HEAD) or the date you got the build.
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: PC
+      description: Graphics card, processor, memory, Windows or Linux.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The last lines before it went wrong.
+      render: text

@@ -1,0 +1,37 @@
+{
+  "areas": [
+    "Missions",
+    "Activities and diversions",
+    "Vehicles",
+    "People and AI",
+    "Player and movement",
+    "Weapons and combat",
+    "Police and gangs",
+    "Graphics",
+    "World and map",
+    "Sound and music",
+    "Menus and HUD",
+    "Character and clothes",
+    "Cribs and stores",
+    "Saving and loading",
+    "Performance",
+    "Starting the game",
+    "Other"
+  ],
+  "severities": {
+    "crash": "Crash or freeze",
+    "blocker": "Stops me from going on",
+    "major": "Clearly wrong",
+    "minor": "Small thing"
+  },
+  "original": [
+    "The original does this right",
+    "The original does the same",
+    "I don't know"
+  ],
+  "often": [
+    "Every time",
+    "Sometimes",
+    "Only once"
+  ]
+}
