@@ -1,7 +1,6 @@
 # The labels and options here must match options.json and app.js (tests/test_bot.py checks it).
 name: Report a bug
 description: Something in the SR2 rewrite does not work as it should
-title: ""
 body:
   - type: markdown
     attributes:
